@@ -36,23 +36,17 @@ AI-assisted field extraction is optional. It requires the optional `openai` pack
 
 ## Assessment deliverables
 
-- **Live website:** pending Streamlit Community Cloud deployment.
-- **GitHub repository:** [Infosys Company Intelligence](https://github.com/priyadarshiniSP/infosys-company-intelligence) (private repository; access must be granted to reviewers or changed to public before submission).
+- **Live website:** [Infosys Intelligence on Streamlit](https://infosys-company-intel-priya.streamlit.app/).
+- **GitHub repository:** [Infosys Company Intelligence](https://github.com/priyadarshiniSP/infosys-company-intelligence) (public repository).
 - **Structured data:** `data/processed/` contains company, leadership, founders, locations, relationships, shareholders and pipeline status files. Download CSV/JSON from **Data workflow**.
 - **Automation explanation:** see [methodology](docs/methodology.md).
 - **AI and tools explanation:** see [methodology](docs/methodology.md) and [interview preparation](docs/interview_preparation.md).
 - **Screenshots:** save overview, leadership, footprint and analytics screenshots under `screenshots/` before submission.
 - **Challenges:** see [challenges](docs/challenges.md).
 
-### Publish with Streamlit Community Cloud
+### Deployment
 
-1. Connect the GitHub repository `priyadarshiniSP/infosys-company-intelligence` in Streamlit Community Cloud.
-2. Create an app from the repository and select `app.py` on branch `main`.
-3. Deploy and open the provided URL to confirm the site is reachable.
-4. Add any API secrets only in the Cloud app's Secrets settings. The app can run without AI credentials.
-5. Add the final repository and live site URLs above and capture the required screenshots.
-
-The repository is private at present. Before sharing the project with assessors, either grant their GitHub accounts access or make the repository public. Add the final live app URL here after deployment.
+The app is deployed on Streamlit Community Cloud from the public `main` branch, using `app.py` as the entry point. It runs without API credentials. If the app sleeps while idle, opening the live link starts it again.
 
 ## Project layout
 
