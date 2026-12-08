@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Infosys About Us",
+    "url": "https://www.infosys.com/about/",
+    "supports": "Company overview, industry, operating footprint and company navigation",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys History",
+    "url": "https://www.infosys.com/about/history.html",
+    "supports": "Company history and 1981 founding context",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Founders",
+    "url": "https://www.infosys.com/about/management-profiles/founders.html",
+    "supports": "Founder and co-founder names",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Management Profiles",
+    "url": "https://www.infosys.com/about/management-profiles.html",
+    "supports": "Board and leadership profiles",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Executive Committee",
+    "url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "supports": "Current executive roles and profile links, including Arun Hoskere",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Annual Report 2025–26",
+    "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=117",
+    "supports": "FY2025–26 senior-management role wording and names, including Arun Kumar H.R.",
+    "as_of": "2026-03-31"
+  },
+  {
+    "label": "Infosys Annual Report 2025–26 · Shareholders",
+    "url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123",
+    "supports": "Shareholders (non-promoter and non-ADR holders) above 1% of equity as of 2026-03-31",
+    "as_of": "2026-03-31"
+  },
+  {
+    "label": "Mohammed Rafee Tarafdar profile",
+    "url": "https://www.infosys.com/iki/about/mohammed-rafee-tarafdar.html",
+    "supports": "CTO designation and professional background",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Services",
+    "url": "https://www.infosys.com/services.html",
+    "supports": "Products, services and business offerings",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Global Locations Report 2025-26",
+    "url": "https://www.infosys.com/investors/reports-filings/documents/global-presence2026.pdf",
+    "supports": "Global office directory and 290 locations across 59 countries as of 2026-03-31",
+    "as_of": "2026-03-31"
+  },
+  {
+    "label": "Infosys Subsidiaries",
+    "url": "https://www.infosys.com/about/subsidiaries.html",
+    "supports": "Selected subsidiaries and associated entities",
+    "as_of": "2026-12-08"
+  },
+  {
+    "label": "Infosys Global Alliances and Partnerships",
+    "url": "https://www.infosys.com/about/alliances.html",
+    "supports": "Selected strategic alliance partner records (AWS, SAP, Oracle, Google Cloud, Microsoft)",
+    "as_of": "2026-12-08"
+  }
+]

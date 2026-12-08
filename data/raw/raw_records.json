@@ -1,0 +1,192 @@
+[
+  {
+    "record_type": "company_profile",
+    "field": "description",
+    "value": "Infosys is a global leader in next-generation digital services and consulting. It enables clients in 59 countries to navigate digital transformation.",
+    "source_url": "https://www.infosys.com/about/",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "registered_office",
+    "field": "headquarters",
+    "value": "Electronics City, Hosur Road, Bengaluru, Karnataka 560 100, India",
+    "source_url": "https://www.infosys.com/investors/shareholder-services/faqs.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Nandan M. Nilekani",
+    "designation": "Co-founder and Chairman of the Board",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Nitin Paranjpe",
+    "designation": "Vice Chairman and Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Salil Parekh",
+    "designation": "Chief Executive Officer and Managing Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "D. Sundaram",
+    "designation": "Lead Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Bobby Parikh",
+    "designation": "Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Chitra Nayak",
+    "designation": "Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Govind Iyer",
+    "designation": "Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Helene Auriol Potier",
+    "designation": "Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Diane Enberg Jurgens",
+    "designation": "Independent Director",
+    "source_url": "https://www.infosys.com/about/management-profiles.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Ashiss Kumar Dash",
+    "designation": "CEO Designate",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Anand Swaminathan",
+    "designation": "EVP & Global Head - Communications, Media & Technology",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Arun Hoskere",
+    "designation": "EVP & Global Head - Business Strategy, Planning & Operations",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Dennis Gada",
+    "designation": "EVP & Global Head - Banking & Financial Services",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Dinesh Rao",
+    "designation": "EVP & Chief Delivery Officer",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Inderpreet Sawhney",
+    "designation": "Chief Legal Officer & Chief Compliance Officer",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Jasmeet Singh",
+    "designation": "EVP & Global Head - Manufacturing",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Jayesh Sanghrajka",
+    "designation": "Chief Financial Officer",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Karmesh Vaswani",
+    "designation": "EVP & Global Head - Consumer Goods & Tech, Retail and Logistics",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Mitrankur (Mit) Majumdar",
+    "designation": "EVP & Global Head - Services Utilities Resources and Energy",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Satish H. C.",
+    "designation": "EVP & Chief Delivery Officer",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Shaji Mathew",
+    "designation": "Chief Human Resources Officer",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "record_type": "leadership",
+    "field": "person",
+    "value": "Sumit Virmani",
+    "designation": "EVP & Chief Marketing Officer",
+    "source_url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  }
+]

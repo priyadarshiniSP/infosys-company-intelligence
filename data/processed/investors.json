@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Life Insurance Corporation of India",
+    "holder_type": "Insurance company",
+    "holding_percent": 10.67,
+    "shares_held": 432782872,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "ICICI Prudential Mutual Fund",
+    "holder_type": "Mutual fund",
+    "holding_percent": 4.38,
+    "shares_held": 177653879,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "SBI Mutual Fund",
+    "holder_type": "Mutual fund",
+    "holding_percent": 4.31,
+    "shares_held": 174628701,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "NPS Trust",
+    "holder_type": "Pension trust",
+    "holding_percent": 2.77,
+    "shares_held": 112180175,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "Nippon India Mutual Fund",
+    "holder_type": "Mutual fund",
+    "holding_percent": 2.07,
+    "shares_held": 84066207,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "HDFC Mutual Fund",
+    "holder_type": "Mutual fund",
+    "holding_percent": 1.88,
+    "shares_held": 76375295,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "UTI Mutual Fund",
+    "holder_type": "Mutual fund",
+    "holding_percent": 1.64,
+    "shares_held": 66441623,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "SBI Life Insurance Company Limited",
+    "holder_type": "Insurance company",
+    "holding_percent": 1.3,
+    "shares_held": 52826814,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "Vanguard Total International Stock Index Fund",
+    "holder_type": "Investment fund",
+    "holding_percent": 1.24,
+    "shares_held": 50243818,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "Vanguard Emerging Markets Stock Index Fund (A Series of Vanguard International Equity Index Fund)",
+    "holder_type": "Investment fund",
+    "holding_percent": 1.17,
+    "shares_held": 47583216,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  },
+  {
+    "name": "Aditya Birla Sun Life Mutual Fund",
+    "holder_type": "Mutual fund",
+    "holding_percent": 1.02,
+    "shares_held": 41273453,
+    "as_of": "2026-03-31",
+    "source_url": "https://www.infosys.com/investors/reports-filings/annual-report/annual/documents/infosys-ar-26.pdf#page=123"
+  }
+]

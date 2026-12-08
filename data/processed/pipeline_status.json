@@ -1,0 +1,79 @@
+{
+  "completed_at": "2026-12-08T09:49:39.340978+00:00",
+  "sources_attempted": 2,
+  "sources_succeeded": 0,
+  "records_collected": 0,
+  "sources": [
+    {
+      "label": "Infosys About Us",
+      "url": "https://www.infosys.com/about/",
+      "status_code": "Unavailable",
+      "records": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.infosys.com/about/"
+    },
+    {
+      "label": "Infosys Shareholder FAQs",
+      "url": "https://www.infosys.com/investors/shareholder-services/faqs.html",
+      "status_code": "Not attempted",
+      "records": 0,
+      "message": "Not attempted because the About page request failed first."
+    },
+    {
+      "label": "Infosys management profiles",
+      "url": "https://www.infosys.com/about/management-profiles.html",
+      "status_code": "Unavailable",
+      "records": 0,
+      "message": "403 Client Error: Forbidden for url: https://www.infosys.com/about/management-profiles.html"
+    },
+    {
+      "label": "Infosys executive committee",
+      "url": "https://www.infosys.com/about/management-profiles/executive-committee.html",
+      "status_code": "Not attempted",
+      "records": 0,
+      "message": "Not attempted because the management profile request failed first."
+    }
+  ],
+  "errors": [
+    "Company overview: HTTPError: 403 Client Error: Forbidden for url: https://www.infosys.com/about/",
+    "Leadership: HTTPError: 403 Client Error: Forbidden for url: https://www.infosys.com/about/management-profiles.html"
+  ],
+  "ai_mode": "Rule-based source extraction; optional API module available",
+  "validation_summary": "7/7 checks passed",
+  "validation": [
+    {
+      "check": "Company company_name present",
+      "passed": true,
+      "detail": "Present"
+    },
+    {
+      "check": "Company description present",
+      "passed": true,
+      "detail": "Present"
+    },
+    {
+      "check": "Company source_url present",
+      "passed": true,
+      "detail": "Present"
+    },
+    {
+      "check": "Company collected_at present",
+      "passed": true,
+      "detail": "Present"
+    },
+    {
+      "check": "Leadership rows have names",
+      "passed": true,
+      "detail": "22 of 22 named"
+    },
+    {
+      "check": "Leadership rows retain source URLs",
+      "passed": true,
+      "detail": "22 of 22 sourced"
+    },
+    {
+      "check": "Duplicate leadership rows",
+      "passed": true,
+      "detail": "0 duplicates detected"
+    }
+  ]
+}

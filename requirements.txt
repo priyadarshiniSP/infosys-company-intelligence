@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+pandas>=2.2,<4
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+plotly>=5.20,<8
+python-dotenv>=1,<2
+# Optional AI extraction: pip install openai

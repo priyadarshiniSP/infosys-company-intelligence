@@ -1,0 +1,72 @@
+[
+  {
+    "organization": "EdgeVerve Systems",
+    "relationship_type": "Subsidiary",
+    "description": "Selected subsidiary listed on the official Infosys site",
+    "source_url": "https://www.infosys.com/about/",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Infosys BPM",
+    "relationship_type": "Subsidiary",
+    "description": "Selected subsidiary listed on the official Infosys site",
+    "source_url": "https://www.infosys.com/about/",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Infosys Consulting",
+    "relationship_type": "Subsidiary",
+    "description": "Selected subsidiary listed on the official Infosys site",
+    "source_url": "https://www.infosys.com/about/",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Infosys Public Services",
+    "relationship_type": "Subsidiary",
+    "description": "Selected subsidiary listed on the official Infosys site",
+    "source_url": "https://www.infosys.com/about/",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Amazon Web Services (AWS)",
+    "relationship_type": "Strategic alliance partner",
+    "description": "Infosys describes itself as a global premier consulting and managed services partner",
+    "source_url": "https://www.infosys.com/about/alliances.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "SAP",
+    "relationship_type": "Strategic alliance partner",
+    "description": "Infosys describes itself as an SAP Global Strategic Services Partner",
+    "source_url": "https://www.infosys.com/about/alliances.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Oracle",
+    "relationship_type": "Strategic alliance partner",
+    "description": "Infosys describes a strategic alliance with Oracle",
+    "source_url": "https://www.infosys.com/about/alliances.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Google Cloud",
+    "relationship_type": "Strategic alliance partner",
+    "description": "Infosys describes itself as a global premier partner of Google Cloud",
+    "source_url": "https://www.infosys.com/about/alliances.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "Microsoft",
+    "relationship_type": "Strategic alliance partner",
+    "description": "Listed in the official Infosys alliances and partnerships directory",
+    "source_url": "https://www.infosys.com/about/alliances.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  },
+  {
+    "organization": "NVIDIA",
+    "relationship_type": "Strategic alliance partner",
+    "description": "Infosys states it has entered an alliance with NVIDIA",
+    "source_url": "https://www.infosys.com/about/alliances/nvidia.html",
+    "collected_at": "2026-12-08T09:06:48+00:00"
+  }
+]

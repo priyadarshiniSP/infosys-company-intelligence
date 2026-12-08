@@ -1,0 +1,23 @@
+{
+  "company_name": "Infosys Limited",
+  "description": "Infosys is a global leader in next-generation digital services and consulting. It enables clients in 59 countries to navigate digital transformation.",
+  "headquarters": "Electronics City, Hosur Road, Bengaluru, Karnataka 560 100, India",
+  "industry": "Global consulting and IT services",
+  "countries_present": 59,
+  "global_locations": 290,
+  "website": "www.infosys.com",
+  "website_url": "https://www.infosys.com/",
+  "founded": "1981",
+  "services": ["Infosys Topaz", "Infosys Cobalt", "Infosys Aster", "Consulting", "Data and AI", "Cloud", "Engineering services", "Cybersecurity", "Business process management"],
+  "source_url": "https://www.infosys.com/about/",
+  "fact_sources": {
+    "description": "https://www.infosys.com/about/",
+    "headquarters": "https://www.infosys.com/investors/shareholder-services/faqs.html",
+    "industry": "https://www.infosys.com/about/",
+    "founded": "https://www.infosys.com/about/",
+    "services": "https://www.infosys.com/about/"
+  },
+  "data_note": "Company facts are linked to official public pages. Leadership was reviewed on the official Board and Executive Committee pages on December 8, 2026. The automated Requests client currently receives HTTP 403 from Infosys pages; it respects that response and preserves this reviewed snapshot.",
+  "collected_at": "2026-12-08T09:06:48+00:00",
+  "snapshot_date": "2026-12-08"
+}
